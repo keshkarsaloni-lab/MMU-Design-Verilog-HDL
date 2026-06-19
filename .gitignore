@@ -1,0 +1,18 @@
+# Waveform files
+*.vcd
+*.vvp
+
+# Simulation outputs
+*.log
+*.out
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Temporary files
+*.tmp
+*.bak
